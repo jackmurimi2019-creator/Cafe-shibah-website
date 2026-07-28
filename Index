@@ -322,4 +322,78 @@ width:100%;
 height:250px;
 object-fit:cover;
 border-radius:15px;
-}
+}<section id="gallery">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="Restaurant">
+
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" alt="Food">
+
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="Coffee">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Meal">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<h3>Visit Us</h3>
+
+<p><strong>Cafe Shibah</strong></p>
+
+<p>Maua Town, Meru County, Kenya</p>
+
+<p><strong>Phone:</strong> 0725 961 278</p>
+
+<p><strong>Opening Hours:</strong></p>
+
+<p>Monday - Sunday</p>
+
+<p>6:00 AM – 8:00 PM</p>
+
+</div>
+
+<div class="contact-box">
+
+<h3>Why Choose Us?</h3>
+
+<p>✔ Freshly Prepared Meals</p>
+
+<p>✔ Quality Coffee & Drinks</p>
+
+<p>✔ Friendly Customer Service</p>
+
+<p>✔ Clean & Comfortable Environment</p>
+
+<p>✔ Affordable Prices</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Cafe Shibah</h2>
+
+<p>Serving Great Food with Great Hospitality.</p>
+
+<p>© 2026 Cafe Shibah. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+
+</html>
